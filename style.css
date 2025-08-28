@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@layer theme {
+  @theme {
+    --color-blue: #00BCFF; /* blue-500 */
+    --color-secondary: #f43f5e; /* rose-500 */
+    --color-whiteshade:#EBEFF5;
+    --color-nilla:#0E4B8A;
+  }
+}
